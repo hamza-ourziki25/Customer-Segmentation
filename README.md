@@ -64,14 +64,6 @@ Each group must carry out these eight steps:
 - An **oral presentation of 10 to 15 minutes**.
 - A **demonstration of the results and their interpretation**.
 
-### 📄 [From the document] — Groups assigned to Project 2
-
-| Group | Students |
-|---|---|
-| 4 | Ameziane Khadija, Hamza Ourziki |
-| 8 | Aroua Brahmi, Gamrani Khadija |
-| 12 | Lachqar Rim, Nachat Maryem |
-
 ### 💡 [Added explanation] — A point you should notice early
 
 The general specification mentions `GridSearchCV` / `RandomizedSearchCV`. These tools are designed for **supervised** learning (they need a score computed against true labels). Clustering is **unsupervised**, so you need a small adaptation, explained in [Section 9](#9-step-5--optimization-of-hyperparameters). Understanding this shows the evaluator that you grasp the difference.
