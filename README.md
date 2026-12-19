@@ -62,7 +62,7 @@ Each group must carry out these eight steps:
 - A well-commented **Python notebook**.
 - A **scientific report of 8 to 12 pages**.
 - An **oral presentation of 10 to 15 minutes**.
-- A **demonstration of the results and their interpretation**.
+- A **demonstration of the results and their interpretation**.<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1920 1080\" width=\"1920\" height=\"1080\"><rect width=\"1920\" height=\"1080\" fill=\"#cfe8ff\"/><rect y=\"800\" width=\"1920\" height=\"280\" fill=\"#b08968\"/><rect x=\"1300\" y=\"150\" width=\"400\" height=\"300\" fill=\"#9ad1ff\" stroke=\"#6b4f3a\" stroke-width=\"12\"/><rect x=\"200\" y=\"250\" width=\"300\" height=\"500\" fill=\"#e9c46a\"/><g transform=\"translate(640,700)\"><rect x=\"-60\" y=\"0\" width=\"120\" height=\"200\" rx=\"40\" fill=\"#f4a261\"/><circle cx=\"0\" cy=\"-20\" r=\"70\" fill=\"#ffe0bd\"/><circle cx=\"-25\" cy=\"-30\" r=\"8\" fill=\"#222\"/><circle cx=\"25\" cy=\"-30\" r=\"8\" fill=\"#222\"/><path d=\"M-30 5 Q0 30 30 5\" stroke=\"#222\" stroke-width=\"6\" fill=\"none\"/><text y=\"260\" font-size=\"40\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Arial\">Chef Benny</text></g><g transform=\"translate(1280,700)\"><rect x=\"-60\" y=\"0\" width=\"120\" height=\"200\" rx=\"40\" fill=\"#2a9d8f\"/><circle cx=\"0\" cy=\"-20\" r=\"70\" fill=\"#ffe0bd\"/><circle cx=\"-25\" cy=\"-30\" r=\"8\" fill=\"#222\"/><circle cx=\"25\" cy=\"-30\" r=\"8\" fill=\"#222\"/><path d=\"M-30 5 Q0 30 30 5\" stroke=\"#222\" stroke-width=\"6\" fill=\"none\"/><text y=\"260\" font-size=\"40\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Arial\">Bubbles</text></g></svg>
 
 ### 💡 [Added explanation] — A point you should notice early
 
