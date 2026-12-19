@@ -1,3 +1,5 @@
-Méthode,Clusters,Silhouette,Davies_Bouldin,Calinski_Harabasz
-KMEANS,3,0.2374,1.6154,2901.6419
-AGGLO,6,0.1816,1.6354,1860.6286
+Méthode,Clusters,Bruit,Plus_gros_%,Silhouette,Davies_Bouldin,Calinski_Harabasz
+KMEANS,3,0,35.2626,0.2374,1.6154,2901.6419
+AGGLO,6,0,22.3575,0.1816,1.6354,1860.6286
+DBSCAN,3,502,98.4612,0.2383,0.9804,168.6059
+GMM,6,0,22.4693,0.1793,1.7904,1613.857
