@@ -1,0 +1,34 @@
+# ── Data processing ───────────────────────────────────────────────────────
+pandas
+numpy
+
+# ── Machine learning ──────────────────────────────────────────────────────
+scikit-learn
+
+# ── Experiment tracking ───────────────────────────────────────────────────
+mlflow
+
+# ── Data & model versioning ───────────────────────────────────────────────
+dvc
+dvc-s3        # DVC remote backend (we'll use an S3-compatible local store)
+
+# ── Model monitoring ──────────────────────────────────────────────────────
+evidently
+
+# ── API serving ───────────────────────────────────────────────────────────
+fastapi
+uvicorn
+pydantic
+
+# ── Streamlit dashboard ───────────────────────────────────────────────────
+streamlit
+requests     # Streamlit app calls the FastAPI backend
+
+# ── Testing ───────────────────────────────────────────────────────────────
+pytest
+httpx       # Required by FastAPI's TestClient
+
+# ── Utilities ─────────────────────────────────────────────────────────────
+pyyaml          # Reading params.yaml
+joblib          # Saving/loading sklearn objects
+python-dotenv   # Loading .env files
